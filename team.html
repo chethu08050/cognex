@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>COGNEX</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Ubuntu:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --dark-bg: #121212;
+            --darker-bg: #0a0a0a;
+            --dark-surface: #1e1e1e;
+            --dark-primary: #199292;
+            --dark-secondary: #03dac6;
+            --dark-text: #ffffff;
+            --dark-text-secondary: #b3b3b3;
+            --dark-border: #2d2d2d;
+            --dark-hover: #2c2c2c;
+            --dark-overlay: rgba(0, 0, 0, 0.7);
+            --dark-accent: #6c63ff;
+            --dark-success: #00c853;
+            --dark-warning: #ffd600;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: var(--dark-text);
+            font-family: Arial, sans-serif;
+        }
+
+        .container-fluid {
+            padding: 20px;
+            background-color: var(--dark-bg);
+        }
+
+        .team_container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            background: var(--dark-surface) !important;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+            border: 1px solid var(--dark-border);
+        }
+
+        .box:hover {
+            transform: translateY(-10px);
+            border-color: var(--dark-primary);
+        }
+
+        .img-box img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            border: none !important;
+            background: none !important;
+            box-shadow: none !important;
+            outline: none !important;
+        }
+
+        .detail-box {
+            margin-top: 15px;
+        }
+
+        .detail-box h5 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: #e0e0e0;  /* Dark white color */
+            font-weight: 500;
+        }
+
+        .detail-box p {
+            font-size: 0.9rem;
+            color: var(--dark-text-secondary);
+        }
+
+        .social_box {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--dark-overlay);
+            color: var(--dark-text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            border-radius: 8px;
+        }
+
+        .box:hover .social_box {
+            opacity: 1;
+        }
+
+        .social_box a {
+            margin: 0 10px;
+            text-decoration: none;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--dark-surface);
+            color: var(--dark-text);
+            font-size: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .social_box a:hover {
+            background-color: var(--dark-primary);
+            color: var(--dark-text);
+            transform: translateY(-3px);
+        }
+
+        /* Individual Icon Colors */
+        .social_box a:nth-child(1) {
+            background-color: #3b5998;
+        }
+
+        .social_box a:nth-child(2) {
+            background-color: #1da1f2;
+        }
+
+        .social_box a:nth-child(3) {
+            background-color: #0077b5;
+        }
+
+        .social_box a:nth-child(4) {
+            background-color: #e4405f;
+        }
+
+        /* Change on Hover */
+        .social_box a:nth-child(1):hover {
+            background-color: #2d4373;
+        }
+
+        .social_box a:nth-child(2):hover {
+            background-color: #1991db;
+        }
+
+        .social_box a:nth-child(3):hover {
+            background-color: #005983;
+        }
+
+        .social_box a:nth-child(4):hover {
+            background-color: #c13584;
+        }
+
+        /* Navbar Styles */
+        .container-fluid.sticky-top {
+            background-color: var(--darker-bg) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar-dark {
+            background-color: var(--darker-bg) !important;
+        }
+
+        .navbar-dark .navbar-nav .nav-link {
+            color: var(--dark-text) !important;
+        }
+
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: var(--dark-primary) !important;
+        }
+        .btn.text-white.p-0 {
+            margin-right: 0.4cm;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar {
+                padding: 1rem;
+                width: 100%;
+            }
+
+            .navbar-collapse {
+                background-color: var(--darker-bg);
+                padding: 1rem;
+                border-radius: 0.5rem;
+                margin-top: 1rem;
+            }
+
+            .nav-item {
+                margin: 0.5rem 0;
+            }
+        }
+        /* Hero Section */
+        .hero-header {
+            background: linear-gradient(to right, var(--darker-bg), var(--dark-bg)) !important;
+        }
+
+        /* Footer Styles */
+        .footer {
+            background: linear-gradient(rgba(255, 255, 255, 0.09), rgba(0, 0, 0, 0.7)), url('img/footer.png') !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            background-attachment: fixed !important;
+            border-top: 1px solid var(--dark-border);
+        }
+
+        .footer .text-white-50 {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .footer .btn-link {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .footer .btn-link:hover {
+            color: var(--dark-primary) !important;
+        }
+
+        /* Search Modal */
+        .modal-content {
+            background: var(--dark-overlay) !important;
+            backdrop-filter: blur(10px);
+        }
+
+        .modal-header .btn-close {
+            background-color: var(--dark-text) !important;
+        }
+
+        .form-control {
+            background-color: rgba(255, 255, 255, 0.1) !important;
+            border-color: var(--dark-border) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .form-control:focus {
+            border-color: var(--dark-primary) !important;
+            box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            background-color: var(--dark-primary) !important;
+            color: var(--dark-text) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--dark-accent) !important;
+            transform: translateY(-3px);
+        }
+
+        /* Spinner */
+        .spinner-grow {
+            color: var(--dark-primary) !important;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb-item a {
+            color: var(--dark-text) !important;
+        }
+
+        .breadcrumb-item.active {
+            color: var(--dark-text-secondary) !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+<!-- Navbar Start -->
+<div class="container-fluid sticky-top" style="background-color: #1363C6; padding: 0;">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-dark p-0">
+            <a href="index.html" class="navbar-brand d-flex align-items-center">
+                <h1 class="text-white m-0">COGNEX<span class="text-dark"></span></h1>
+                <img src="img/logo.png" alt="Logo" class="me-2" style="width: 60px; height: 55px;">
+            </a>
+            <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="service.html" class="nav-item nav-link">Services</a>
+                    <a href="project.html" class="nav-item nav-link">Projects</a>
+                    <a href="team.html" class="nav-item nav-link">Our Team</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                <button type="button" class="btn text-white p-0 d-none d-lg-block" data-bs-toggle="modal"
+                    data-bs-target="#searchModal"><i class="fa fa-search"></i></button>
+            </div>
+        </nav>
+    </div>
+</div>
+<!-- Navbar End -->
+
+    <!-- Hero Start -->
+    <div class="container-fluid pt-5 bg-primary hero-header">
+        <div class="container pt-5">
+            <div class="row g-5 pt-5">
+                <div class="col-lg-6 align-self-center text-center text-lg-start mb-lg-5">
+                    <h1 class="display-4 text-white mb-4 animated slideInRight">Our Team</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-start mb-0">
+                            <li class="breadcrumb-item"><a class="text-white" href="index.html">Home</a></li>
+                            <li class="breadcrumb-item"><a class="text-white" href="#">Pages</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">Our Team</li>
+                        </ol>
+                    </nav>
+                </div>
+                <div class="col-lg-6 align-self-end text-center text-lg-end">
+                    <img class="" src="img/hero-img.png" alt="" style="width: 100%; max-width: 500px; height: 350px;">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Full Screen Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content" style="background: rgba(20, 24, 62, 0.7);">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn btn-square bg-white btn-close" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center justify-content-center">
+                    <div class="input-group" style="max-width: 600px;">
+                        <input type="text" class="form-control bg-transparent border-light p-3"
+                            placeholder="Type search keyword">
+                        <button class="btn btn-light px-4"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Search End -->
+
+
+  <!-- team section -->
+  <section class="team_section layout_padding" id="team" href="#team">
+    <div class="container-fluid">
+      <div class="team_container">
+        <div class="row">
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/sairam.png"  alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Panchakarla Leela Sai Ram
+                </h5>
+                <p>
+                  President
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/Leelasairam03" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/panchakarla-leela-sai-ram-9799ab279/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/panchakarlasairam/?hl=en#">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/abhinavps.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Abhinav P S
+                </h5>
+                <p>
+                  Vice President
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/Abhinav9139" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/abhinav-ps-4278362a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/abhinav_achary?igsh=MWdsMTAxYWFpaXMxMg==">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/shashwat.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Shashwath K S
+                </h5>
+                <p>
+                  Alumini
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/Shashwath-K" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://in.linkedin.com/in/shashwath-kukkunoor-2b4277225">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/shashwath_kukku">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/hrithiksha.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Hrithiksha L
+                </h5>
+                <p>
+                  Alumini
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/your-profile" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="#">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/durga.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Durga Prasad
+                </h5>
+                <p>
+                  Alumini
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/MrDPrasad" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/durga-prasad-nayak-471626231/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="#">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Ananya S.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Ananya S
+                </h5>
+                <p>
+                  Alumini
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/AnanyaSoorthila" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ananya-s-16995328a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/ananya_soorthila/profilecard/?igsh=bDJzMjAwZWkyamp3">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div> -->
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/praju.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Prajwal K
+                </h5>
+                <p>
+                  General Secretory
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/Prajxl" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/prajwal-k-164b2b279?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/prajxl/">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Amarjith S.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Amarjith S
+                </h5>
+                <p>
+                  Marketing Head
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/Amaruzz" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/amarjith-s-024732301/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/amarjith_01/">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Arpitha Shetty.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Arpitha Shetty 
+                </h5>
+                <p>
+                  Technical Lead
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/Arpitha046" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/arpitha-shetty-72325b27a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a>
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Anaina Raj P G.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Anaina Raj P G
+                </h5>
+                <p>
+                  Event Coordinator
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/Anainaraj" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/anaina-raj-p-g-a87b2a279?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/aina______26/profilecard/?igsh=ODF3cDh6bXFya3d2">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/savitha.jpg"  alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Dr. Savitha C K
+                </h5>
+                <p>
+                  Treasurer(HOD AIML)
+                </p>
+              </div>
+              <div class="social_box">
+                <a  target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a >
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a >
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div> -->
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Bhoomika.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Bhoomika D
+                </h5>
+                <p>
+                  Joint Secretary
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/Bhoomika01D" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/bhoomika-d-498004301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/__bhoomiii__/profilecard/?igsh=bHBrZ3l1cG9ocjdo">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Anjan Krishna.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Anjan Krishna 
+                </h5>
+                <p>
+                  Joint Treasurer 
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/anjnn" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/anjan-krishna-0a665a314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/anjnnnnnn?igsh=MW03MWJoMW1nc21oYQ==">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div> -->
+         <!--<div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/liya.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Liya Thaslifa 
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/liyashaid" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/liya-thaslifa-631189339/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B12QQmvPHTz%2BkPo%2BPQtUWiQ%3D%3D">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/__liyx___/?utm_source=ig_web_button_share_sheet">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>-->
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/karthik.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Karthik
+                </h5>
+                <p>
+                  Alumini
+                </p>
+              </div>
+              <div class="social_box">
+                <a target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/karthik-k-v-aiconsultant/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/gagan_gowda_2?igsh=MXZoNXZvMnUzd3VsdA==">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Sona.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Sona
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/your-profile" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/sona-japrel-68421032b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/sona_japrel/profilecard/?igsh=NHFzdDJuY2Q3NDdp">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Kavya Rao.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Kavyashree M
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/kavyashreeM2004" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/kavyashree-m-7a420632b/" target="_blank">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/____.kavya.__rao__?igsh=aGhxN3U1d3Q4YjVh" target="_blank">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div>
+               
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Kushi_k_t.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Kushi K T
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/kushi-K-T" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/kushi-k-t-370092301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/kushi_k_t/profilecard/?igsh=MmdqNGZ4anBkYXVi">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/dhrithika.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Dhrithika
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/dhrithika" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/dhrithika-b-89830a299?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=andr">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Prajwal Ps.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Prajwal P S
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/praxjt" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/prajwalps">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a >
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div> -->
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Sonika Somanna.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Sonika M S
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/sonikasomanna5" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/sonika-somanna-9421262b2/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B3w1AZekOS%2BKznkx73RX6jQ%3D%3D">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a>
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Anish A.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Anish A
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/anish-ad" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/anish-a-42a421336/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/__anish__a__/?hl=en#">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div> -->
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Jithin Krishnan.v.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  jithinkrishnan 
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a  target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a>
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="http://instagram.com/jithin_x256/">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div> -->
+          <!-- </div> -->
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Vismaya N T.jpg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Vismaya N T
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://github.com/Vismaya-NT" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/vismaya-n-t-4a27aa300?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/_vismaya._.__?igsh=eTY3MnVicHhtZzky">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <!-- <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/Shammas Sha.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Mahammad shammas
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a  target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/shammas-chammu-5a0114339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/mhd._shammaz/profilecard/?igsh=MTRqaWtpY2EzcnU5aA==">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div> -->
+          <div class="col-lg-3 col-sm-6">
+            <div class="box " >
+              <div class="img-box">
+                <img src="img/aryashree.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Aryasree A
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+               <div class="social_box">
+                <a href="https://aryasreeportfolio.my.canva.site/" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/aryasree-a-0a4121338?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/__arya.a___?igsh=MXRkZnozZGl0OG11Yw%3D%3D&utm_source=ig_contact_invite#">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+                
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/chetan.jpg"  alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  CHETHAN KUMAR H C
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/chethu08050" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/chethan-kumar-h-c-3b3907279/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/classy.chethu?igsh=cXNid29mM2k2M2Fm">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="box ">
+              <div class="img-box">
+                <img src="img/likhith.jpeg"  alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Likhith K R
+                </h5>
+                <p>
+                  Member
+                </p>
+              </div>
+              <div class="social_box">
+                <a href="https://github.com/Leelasairam03" target="_blank" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/likhith-k-r-9703ab327/">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/panchakarlasairam/?hl=en#">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div> 
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end team section -->
+
+
+
+   <!-- Footer Start -->
+   <div class="container-fluid bg-dark text-white-50 footer pt-5">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
+                <a href="index.html" class="d-inline-block mb-3">
+                    <h1 class="text-white">COGNEX<span class="text-primary"></span></h1>
+                </a>
+                <p class="mb-0">At Cognex, we are committed to fostering innovation and technological excellence. Join us in exploring the endless possibilities in coding, artificial intelligence, and creative problem-solving. Together, we build, learn, and grow.</p>
+            </div>
+            <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                <h5 class="text-white mb-4">Get In Touch</h5>
+                <p><i class="fa fa-map-marker-alt me-3"></i>KVGCE, Karnataka, INDIA</p>
+                <p><i class="fa fa-envelope me-3"></i>csedepartment30@gmail.com</p>
+                <div class="d-flex pt-2">
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/cognex.ai"><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                <h5 class="text-white mb-4">Popular Link</h5>
+                <a class="btn btn-link" href="about.html">About Us</a>
+                <a class="btn btn-link" href="contact.html">Contact Us</a>
+                <a class="btn btn-link" href="service.html">Services</a>
+                <a class="btn btn-link" href="project.html">Projects</a>
+                
+            </div>
+            <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
+                <h5 class="text-white mb-4">Our Services</h5>
+                <a class="btn btn-link" >Custom web development</a>
+                <a class="btn btn-link" >Machine learning</a>
+                <a class="btn btn-link" >AI Powered Chatbots</a>
+                <a class="btn btn-link" >Data Science</a>
+                <a class="btn btn-link" >Robot Technology</a>
+            </div>
+        </div>
+    </div>
+    <div class="container wow fadeIn" data-wow-delay="0.1s">
+        <div class="copyright">
+            <div class="row">
+              <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <a class="border-bottom" href="#">COGNEX</a>, All Right Reserved.
+
+               <!--/*** This template is free as long as you keep the footer author's credit link/attribution link/backlink. If you'd like to use the template without the footer author's credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+               Designed By <a class="border-bottom" href="">Cognex Team</a>
+           </div>
+           <div class="col-md-6 text-center text-md-end">
+               <div class="footer-menu">
+                   <a href="index.html">Home</a>
+                   <a href="">Cookies</a>
+                   <a href="faq.html">FAQs</a>
+               </div>
+           </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top pt-2"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>COGNEX</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Ubuntu:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        :root {
+            --dark-bg: #121212;
+            --darker-bg: #0a0a0a;
+            --dark-surface: #1e1e1e;
+            --dark-primary: #199292;
+            --dark-secondary: #03dac6;
+            --dark-text: #ffffff;
+            --dark-text-secondary: #b3b3b3;
+            --dark-border: #2d2d2d;
+            --dark-hover: #2c2c2c;
+            --dark-overlay: rgba(0, 0, 0, 0.7);
+            --dark-accent: #6c63ff;
+            --dark-success: #00c853;
+            --dark-warning: #ffd600;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: var(--dark-text);
+        }
+
+        .bg-white {
+            background-color: var(--dark-surface) !important;
+        }
+
+        .bg-light {
+            background-color: var(--dark-bg) !important;
+        }
+
+        .bg-primary {
+            background-color: var(--dark-primary) !important;
+        }
+
+        .text-primary {
+            color: var(--dark-primary) !important;
+        }
+
+        .text-white-50 {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .btn-primary {
+            background-color: var(--dark-primary) !important;
+            border-color: var(--dark-primary) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .btn-outline-primary {
+            color: var(--dark-primary) !important;
+            border-color: var(--dark-primary) !important;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--dark-primary) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .btn-outline-light {
+            color: var(--dark-text);
+            border-color: var(--dark-text);
+        }
+
+        .btn-outline-light:hover {
+            background-color: var(--dark-text);
+            color: var(--dark-bg);
+        }
+
+        .navbar-dark {
+            background-color: var(--darker-bg) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .footer {
+            background: linear-gradient(rgba(255, 255, 255, 0.09), rgba(0, 0, 0, 0.7)), url('img/footer.png') !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            background-attachment: fixed !important;
+            border-top: 1px solid var(--dark-border);
+        }
+
+        .footer .text-white-50 {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .footer .btn-link {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .footer .btn-link:hover {
+            color: var(--dark-primary) !important;
+        }
+
+        .service-item, .team-item, .case-item {
+            background-color: var(--dark-surface) !important;
+        }
+
+        .accordion-item {
+            background-color: var(--dark-surface) !important;
+            border-color: var(--dark-border) !important;
+        }
+
+        .accordion-button {
+            background-color: var(--dark-surface) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: var(--dark-primary) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .accordion-body {
+            background-color: var(--dark-surface);
+            color: var(--dark-text-secondary);
+        }
+
+        .modal-content {
+            background-color: var(--dark-surface);
+        }
+
+        .form-control {
+            background-color: var(--dark-bg);
+            border-color: var(--dark-text-secondary);
+            color: var(--dark-text);
+        }
+
+        .form-control:focus {
+            background-color: var(--dark-bg);
+            color: var(--dark-text);
+        }
+
+        .border {
+            border-color: var(--dark-text-secondary) !important;
+        }
+
+        .btn-square {
+            background-color: var(--dark-surface);
+        }
+
+        .btn-square:hover {
+            background-color: var(--dark-primary);
+        }
+
+        /* Additional dark theme styles */
+        .hero-header {
+            background: linear-gradient(to right, var(--darker-bg), var(--dark-bg)) !important;
+        }
+
+        .feature {
+            background: linear-gradient(to bottom, var(--darker-bg), var(--dark-bg)) !important;
+        }
+
+        .case-overlay {
+            background: linear-gradient(to top, var(--dark-overlay), transparent) !important;
+        }
+
+        .case-item:hover .case-overlay {
+            background: var(--dark-overlay) !important;
+        }
+
+        .btn-light {
+            background-color: var(--dark-surface) !important;
+            border-color: var(--dark-border) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .btn-light:hover {
+            background-color: var(--dark-hover) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .btn-outline-light {
+            border-color: var(--dark-text) !important;
+        }
+
+        .btn-outline-light:hover {
+            background-color: var(--dark-text) !important;
+            color: var(--dark-bg) !important;
+        }
+
+        .navbar-brand h1 {
+            color: var(--dark-text) !important;
+        }
+
+        .nav-item .nav-link {
+            color: var(--dark-text) !important;
+        }
+
+        .nav-item .nav-link:hover {
+            color: var(--dark-primary) !important;
+        }
+
+        .service-icon {
+            background-color: var(--dark-surface) !important;
+        }
+
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-color: var(--dark-primary) !important;
+        }
+
+        .team-item:hover {
+            border-color: var(--dark-primary) !important;
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .case-item:hover {
+            border-color: var(--dark-primary) !important;
+        }
+
+        .back-to-top {
+            background-color: var(--dark-primary) !important;
+            color: var(--dark-text) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--dark-accent) !important;
+            transform: translateY(-3px);
+        }
+
+        .btn-link {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .btn-link:hover {
+            color: var(--dark-primary) !important;
+        }
+
+        .border-bottom {
+            border-color: var(--dark-border) !important;
+        }
+
+        .copyright {
+            border-top: 1px solid var(--dark-border) !important;
+        }
+
+        .footer-menu a {
+            color: var(--dark-text-secondary) !important;
+        }
+
+        .footer-menu a:hover {
+            color: var(--dark-primary) !important;
+        }
+
+        .spinner-grow {
+            color: var(--dark-primary) !important;
+        }
+
+        .modal-header .btn-close {
+            background-color: var(--dark-text) !important;
+        }
+
+        .searchModal .modal-content {
+            background: var(--dark-overlay) !important;
+            backdrop-filter: none;
+        }
+
+        .searchModal .form-control {
+            background-color: rgba(255, 255, 255, 0.1) !important;
+            border-color: var(--dark-border) !important;
+            color: var(--dark-text) !important;
+        }
+
+        .searchModal .form-control:focus {
+            border-color: var(--dark-primary) !important;
+            box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+        }
+
+        .searchModal .btn-light {
+            background-color: var(--dark-text) !important;
+            color: var(--dark-bg) !important;
+        }
+
+        .searchModal .btn-light:hover {
+            background-color: var(--dark-primary) !important;
+            color: var(--dark-bg) !important;
+        }
+
+        /* Stats section */
+        .stats-item {
+            background-color: var(--dark-surface) !important;
+            border: 1px solid var(--dark-border) !important;
+            transition: all 0.3s ease;
+        }
+
+        .stats-item:hover {
+            border-color: var(--dark-primary) !important;
+            transform: translateY(-3px);
+        }
+
+        /* Navbar Styles */
+        .container-fluid.sticky-top {
+            background-color: var(--darker-bg) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar-dark {
+            background-color: var(--darker-bg) !important;
+        }
+
+        .navbar-dark .navbar-nav .nav-link {
+            color: var(--dark-text) !important;
+        }
+
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: var(--dark-primary) !important;
+        }
+
+        /* Add search button margin */
+        .btn.text-white.p-0 {
+            margin-right: 0.4cm;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar {
+                padding: 1rem;
+                width: 100%;
+            }
+
+            .navbar-collapse {
+                background-color: var(--darker-bg);
+                padding: 1rem;
+                border-radius: 0.5rem;
+                margin-top: 1rem;
+            }
+
+            .nav-item {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top" style="background-color: #1363C6;">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                <a href="index.html" class="navbar-brand d-flex align-items-center">
+                    <h1 class="text-white m-0">COGNEX<span class="text-dark"></span></h1>
+                    <img src="img/logo.png" alt="Logo" class="me-2" style="width: 60px; height: 55px;">
+                </a>
+                <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="service.html" class="nav-item nav-link">Services</a>
+                        <a href="project.html" class="nav-item nav-link">Projects</a>
+                        <a href="team.html" class="nav-item nav-link">Our Team</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <button type="button" class="btn text-white p-0 d-none d-lg-block" data-bs-toggle="modal"
+                        data-bs-target="#searchModal"><i class="fa fa-search"></i></button>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+   <!-- Hero Start -->
+<div class="container-fluid pt-5 bg-primary hero-header mb-5 position-relative">
+    <div class="container pt-5">
+        <div class="row g-5 pt-5">
+            <div class="col-lg-6 align-self-center text-center text-lg-start mb-lg-5">
+                <div class="btn btn-sm border rounded-pill text-white px-3 mb-3 animated slideInRight">COGNEX</div>
+                <h1 class="display-4 text-white mb-4 animated slideInRight">Where Curiosity Meets Intelligence.</h1>
+                <p class="text-white mb-4 animated slideInRight">
+                    Cognex Club is a vibrant community of coding enthusiasts and AI aficionados at KVGCE.
+                    We focus on exploring cutting-edge technologies, from software development to artificial intelligence,
+                    through hands-on projects, workshops, and collaborative learning experiences.
+                </p>
+                <a href="" class="btn btn-light py-sm-3 px-sm-5 rounded-pill me-3 animated slideInRight">Read More</a>
+                <a href="contact.html" class="btn btn-outline-light py-sm-3 px-sm-5 rounded-pill animated slideInRight">Contact Us</a>
+            </div>
+            <div class="col-lg-6 align-self-end text-center text-lg-end">
+                <img class="" src="img/hero-img.png" style="width: 100%; max-width: 550px; height: auto;" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating CodeSprint Button -->
+    <button type="button" class="codesprint-btn btn btn-warning fw-bold"
+        data-bs-toggle="modal" data-bs-target="#codeSprintModal">
+        🚀 Hackathon CodeSprint
+    </button>
+</div>
+<!-- Hero End -->
+
+<!-- CodeSprint Modal -->
+<div class="modal fade" id="codeSprintModal" tabindex="-1" aria-labelledby="codeSprintModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered animate__animated animate__zoomIn">
+        <div class="modal-content">
+            <div class="modal-header bg-warning">
+                <h5 class="modal-title fw-bold" id="codeSprintModalLabel">Hackathon CodeSprint Event</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                🚀 Join the ultimate mini hackathon at KVGCE!  
+                Work in teams, solve challenges, and show your coding skills.
+                <br><br>
+                <strong>Click "Register Now" to visit the hackathon website!</strong>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <a href="http://localhost/cognex-website/cognex-hackathon/index.php" class="btn btn-primary">Visit Hackathon Website</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Animate.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<!-- Custom CSS -->
+<style>
+/* Floating Button Position */
+
+/* Floating Button Default (Desktop) */
+.codesprint-btn {
+    background-color: #1363C6; /* Theme blue */
+    border: none;
+    color: white;
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 1050;
+    padding: 12px 20px;
+    border-radius: 8px;
+    animation: floatUpDown 2s ease-in-out infinite;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    font-weight: bold;
+    text-align: center;
+    line-height: normal;
+}
+
+/* Hover Effect */
+.codesprint-btn:hover {
+    background-color: #0d4a9a;
+}
+
+/* Up & Down Animation */
+@keyframes floatUpDown {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Mobile View: Round Button with Text Inside */
+@media (max-width: 768px) {
+    .codesprint-btn {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        padding: 5px;
+        font-size: 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        white-space: normal; /* Allow text to wrap */
+        word-break: break-word;
+        text-align: center;
+        line-height: 1.2;
+    }
+}
+
+
+
+</style>
+
+    <!-- Full Screen Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content" style="background: rgba(20, 24, 62, 0.7);">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn btn-square bg-white btn-close" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center justify-content-center">
+                    <div class="input-group" style="max-width: 600px;">
+                        <input type="text" class="form-control bg-transparent border-light p-3"
+                            placeholder="Type search keyword">
+                        <button class="btn btn-light px-4"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Search End -->
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="about-img">
+                        <img class="" src="img/about-img.jpg" style="width: 100%; max-width: 550px; height: auto;">
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3">About Us</div>
+                    <h1 class="mb-4">Where Technology Meets Creativity and Community.</h1>
+                    <p class="mb-4">At Cognex, we believe in the transformative power of technology. Our mission is to create a community where students can explore and innovate in the fields of coding, artificial intelligence, and beyond.</p>
+                    <p class="mb-4">Established with the vision of bridging the gap between theoretical knowledge and real-world applications, Cognex Club offers a platform for students to enhance their skills through hands-on projects and competitions. Our members get the opportunity to work on cutting-edge technologies, participate in hackathons, and attend seminars conducted by industry experts.</p>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <h6 class="mb-3"><i class="fa fa-check text-primary me-2"></i>Innovative Projects</h6>
+                            <h6 class="mb-0"><i class="fa fa-check text-primary me-2"></i>Hands-On Learning</h6>
+                        </div>
+                        <div class="col-sm-6">
+                            <h6 class="mb-3"><i class="fa fa-check text-primary me-2"></i>Professional Mentors</h6>
+                            <h6 class="mb-0"><i class="fa fa-check text-primary me-2"></i>Skill Development Hub</h6>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mt-4">
+                        <a class="btn btn-primary rounded-pill px-4 me-3" href="">Read More</a>
+                        <a class="btn btn-outline-primary btn-square me-3" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-primary btn-square me-3" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-primary btn-square me-3" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-primary btn-square" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+    <!-- Service Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3">Our Services</div>
+                    <h1 class="mb-4">Our Exciting AI and Coding Services for Students</h1>
+                    <p class="mb-4">At Cognex Club, we offer a wide range of services designed to help students explore and innovate in the fields of AI, coding, and technology. From hands-on workshops to AI-powered chatbot development, our goal is to equip you with the skills and knowledge to thrive in the tech world.</p>
+                    <a class="btn btn-primary rounded-pill px-4" href="">Read More</a>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="row g-4">
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.1s">
+                                    <div class="service-item d-flex flex-column justify-content-center text-center rounded">
+                                        <div class="service-icon btn-square">
+                                            <i class="fa fa-laptop-code fa-2x text-primary me-2"></i>
+                                        </div>
+                                        <h5 class="mb-3">Custom Web Development</h5>
+                                        <p>We specialize in creating tailored web solutions that enhance user experience and meet your business goals.</p>
+                                        <a class="btn px-3 mt-auto mx-auto" href="">Read More</a>
+                                    </div>
+                                </div>
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.5s">
+                                    <div class="service-item d-flex flex-column justify-content-center text-center rounded">
+                                        <div class="service-icon btn-square">
+                                            <i class="fa fa-globe fa-2x text-primary me-2"></i>
+                                        </div>
+                                        <h5 class="mb-3">Web Applications</h5>
+                                        <p>Our services include custom web application development tailored to meet your business needs.</p>
+                                        <a class="btn px-3 mt-auto mx-auto" href="">Read More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 pt-md-4">
+                            <div class="row g-4">
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.3s">
+                                    <div class="service-item d-flex flex-column justify-content-center text-center rounded">
+                                        <div class="service-icon btn-square">
+                                            <i class="fas fa-robot fa-2x text-primary me-2"></i>
+                                        </div>
+                                        <h5 class="mb-3">AI-Powered Chatbots</h5>
+                                        <p>Harness the power of AI to provide customer interactions and enhance user engagement on your website.</p>
+                                        <a class="btn px-3 mt-auto mx-auto" href="">Read More</a>
+                                    </div>
+                                </div>
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.7s">
+                                    <div class="service-item d-flex flex-column justify-content-center text-center rounded">
+                                        <div class="service-icon btn-square">
+                                            <i class="fa fa-chalkboard-teacher fa-2x text-primary me-2"></i>
+                                        </div>
+                                        <h5 class="mb-3">AI & Coding Workshops</h5>
+                                        <p>Participate in hands-on workshops to master AI and coding, designed for all skill levels.</p>
+                                        <a class="btn px-3 mt-auto mx-auto" href="">Read More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+    <!-- Feature Start -->
+    <div class="container-fluid bg-primary feature pt-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-6 align-self-center mb-md-5 pb-md-5 wow fadeIn" data-wow-delay="0.3s">
+                    <!-- Title Section -->
+                    <div class="btn btn-sm border rounded-pill text-white px-3 mb-3">Why Choose Us</div>
+                    <h1 class="text-white mb-4">We're the Best in AI & Coding with a Passion for Innovation</h1>
+                    <p class="text-light mb-4">At Cognex Club, we bring together students who are passionate about exploring AI, coding, and technology. We provide a collaborative space to learn, innovate, and apply your skills to real-world projects.</p>
+
+                    <!-- Benefits List -->
+                    <div class="d-flex align-items-center text-white mb-3">
+                        <div class="btn-sm-square bg-white text-primary rounded-circle me-3">
+                            <i class="fa fa-check"></i>
+                        </div>
+                        <span>Hands-on learning with real-world AI projects</span>
+                    </div>
+                    <div class="d-flex align-items-center text-white mb-3">
+                        <div class="btn-sm-square bg-white text-primary rounded-circle me-3">
+                            <i class="fa fa-check"></i>
+                        </div>
+                        <span>Collaborative environment to work on cutting-edge technology</span>
+                    </div>
+                    <div class="d-flex align-items-center text-white mb-3">
+                        <div class="btn-sm-square bg-white text-primary rounded-circle me-3">
+                            <i class="fa fa-check"></i>
+                        </div>
+                        <span>Regular workshops and events hosted by industry experts</span>
+                    </div>
+
+                    <!-- Stats Section -->
+                    <div class="row g-4 pt-3">
+                        <div class="col-sm-6">
+                            <div class="d-flex rounded p-3 stats-item">
+                                <i class="fa fa-users fa-3x text-white"></i>
+                                <div class="ms-3">
+                                    <h2 class="text-white mb-0" data-toggle="counter-up">30</h2>
+                                    <p class="text-white mb-0">Active Members</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex rounded p-3 stats-item">
+                                <i class="fa fa-check fa-3x text-white"></i>
+                                <div class="ms-3">
+                                    <h2 class="text-white mb-0" data-toggle="counter-up">10</h2>
+                                    <p class="text-white mb-0">Successful Projects</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Section -->
+                <div class="col-lg-6 align-self-end text-center text-md-end wow fadeIn" data-wow-delay="0.5s">
+                    <img class="" src="img/cognex future.png" alt="AI and Coding" style="width: 100%; max-width: 550px; height: auto;">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature End -->
+
+    <!-- Case Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 500px;">
+                <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3">Case Study</div>
+                <h1 class="mb-4">Explore Our Recent AI Case Studies</h1>
+            </div>
+            <div class="row g-4">
+                <!-- Case Study 1: Robotic Automation -->
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="case-item position-relative overflow-hidden rounded mb-2">
+                        <img class="" src="img/project-1.jpg" alt="Robotic Automation">
+                        <a class="case-overlay text-decoration-none">
+                            <small>Robotic Automation</small>
+                            <h5 class="lh-base text-white mb-3">Developing a robotic system for automating repetitive tasks</h5>
+                            <span class="btn btn-square btn-primary"><i class="fa fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Case Study 2: Machine Learning -->
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="case-item position-relative overflow-hidden rounded mb-2">
+                        <img class="" src="img/project-2.jpg" alt="Machine Learning">
+                        <a class="case-overlay text-decoration-none">
+                            <small>Machine Learning</small>
+                            <h5 class="lh-base text-white mb-3">Implementing machine learning algorithms for real-world applications</h5>
+                            <span class="btn btn-square btn-primary"><i class="fa fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Case Study 3: Predictive Analysis -->
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.7s">
+                    <div class="case-item position-relative overflow-hidden rounded mb-2">
+                        <img class="" src="img/project-3.jpg" alt="Predictive Analysis">
+                        <a class="case-overlay text-decoration-none">
+                            <small>Predictive Analysis</small>
+                            <h5 class="lh-base text-white mb-3">Using data analytics for predicting trends and patterns</h5>
+                            <span class="btn btn-square btn-primary"><i class="fa fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Case End -->
+
+    <!-- FAQs Start-->
+    <div class="container-fluid py-5" style="background-color: #000000;">
+        <div class="container py-5">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 500px;">
+                <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3" style="background-color: #1a1a1a;">Popular FAQs</div>
+                <h1 class="mb-4 text-white">Frequently Asked Questions</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="accordion" id="accordionFAQ1">
+                        <div class="accordion-item wow fadeIn" data-wow-delay="0.1s" style="background-color: #1a1a1a; border-color: #333333;">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne" style="background-color: #1a1a1a; color: #ffffff;">
+                                    How to build a website?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionFAQ1">
+                                <div class="accordion-body" style="background-color: #1a1a1a; color: #b3b3b3;">
+                                    Start by defining your purpose, use tools like HTML/CSS or platforms like WordPress, and host your site on the internet.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item wow fadeIn" data-wow-delay="0.2s" style="background-color: #1a1a1a; border-color: #333333;">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" style="background-color: #1a1a1a; color: #ffffff;">
+                                    How long will it take to get a new website?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                data-bs-parent="#accordionFAQ1">
+                                <div class="accordion-body" style="background-color: #1a1a1a; color: #b3b3b3;">
+                                    It depends on complexity. Simple sites can take hours, while advanced ones might take weeks.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item wow fadeIn" data-wow-delay="0.3s" style="background-color: #1a1a1a; border-color: #333333;">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree" style="background-color: #1a1a1a; color: #ffffff;">
+                                    Do you only create HTML websites?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                data-bs-parent="#accordionFAQ1">
+                                <div class="accordion-body" style="background-color: #1a1a1a; color: #b3b3b3;">
+                                    No, websites can be built using various frameworks and languages like React, Django, or PHP, depending on your needs.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="accordion" id="accordionFAQ2">
+                        <div class="accordion-item wow fadeIn" data-wow-delay="0.5s" style="background-color: #1a1a1a; border-color: #333333;">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive" style="background-color: #1a1a1a; color: #ffffff;">
+                                    Will you maintain my site for me?
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                data-bs-parent="#accordionFAQ2">
+                                <div class="accordion-body" style="background-color: #1a1a1a; color: #b3b3b3;">
+                                    Yes, we offer maintenance services to ensure your website stays updated and functional.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item wow fadeIn" data-wow-delay="0.6s" style="background-color: #1a1a1a; border-color: #333333;">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix" style="background-color: #1a1a1a; color: #ffffff;">
+                                    I'm on a strict budget. Do you have any low cost options?
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                                data-bs-parent="#accordionFAQ2">
+                                <div class="accordion-body" style="background-color: #1a1a1a; color: #b3b3b3;">
+                                    Yes, we provide cost-effective solutions tailored to your needs while maintaining quality.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item wow fadeIn" data-wow-delay="0.4s" style="background-color: #1a1a1a; border-color: #333333;">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour" style="background-color: #1a1a1a; color: #ffffff;">
+                                    Will my website be mobile-friendly?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                data-bs-parent="#accordionFAQ1">
+                                <div class="accordion-body" style="background-color: #1a1a1a; color: #b3b3b3;">
+                                    Yes, all our websites are designed to be responsive and adapt to mobile devices seamlessly.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FAQs End -->
+
+    <!-- Team Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3"><a href="team.html">Our Team</a></div>
+                    <h1 class="mb-4">Meet Our Talented Team Members</h1>
+                    <p class="mb-4">Our team is a dynamic group of innovators, coders, and AI enthusiasts dedicated to pushing the boundaries of technology. Together, we collaborate to create projects, share knowledge, and inspire each other to achieve excellence.</p>
+                    <a class="btn btn-primary rounded-pill px-4" href="team.html">Read More</a>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="row g-4">
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.1s">
+                                    <div class="team-item bg-white text-center rounded p-4 pt-0">
+                                        <img class="img-fluid rounded-circle p-4" src="img/savitha.jpg" alt="">
+                                        <h5 class="mb-0">Dr. Savitha C K</h5>
+                                        <small>Mentor</small>
+                                        <div class="d-flex justify-content-center mt-3">
+                                            <a class="btn btn-square btn-primary m-1" href=""><i
+                                                    class="fab fa-github"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href=""><i
+                                                    class="fab fa-instagram"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href=""><i
+                                                    class="fab fa-linkedin-in"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.5s">
+                                    <div class="team-item bg-white text-center rounded p-4 pt-0">
+                                        <img class="img-fluid rounded-circle p-4" src="img/abhinavps.jpg" alt="">
+                                        <h5 class="mb-0">Abhinav P S</h5>
+                                        <small>Vice President</small>
+                                        <div class="d-flex justify-content-center mt-3">
+                                            <a class="btn btn-square btn-primary m-1" href="https://github.com/Abhinav9139"><i
+                                                    class="fab fa-github"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href="https://www.instagram.com/abhinav_achary?igsh=MWdsMTAxYWFpaXMxMg=="><i
+                                                    class="fab fa-instagram"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href="https://www.linkedin.com/in/abhinav-ps-4278362a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i
+                                                    class="fab fa-linkedin-in"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 pt-md-4">
+                            <div class="row g-4">
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.3s">
+                                    <div class="team-item bg-white text-center rounded p-4 pt-0">
+                                        <img class="img-fluid rounded-circle p-4" src="img/sairam.png" alt="">
+                                        <h5 class="mb-0">Panchakarla Leela Sai Ram</h5>
+                                        <small>President</small>
+                                        <div class="d-flex justify-content-center mt-3">
+                                            <a class="btn btn-square btn-primary m-1" href="https://github.com/Leelasairam03"><i
+                                                    class="fab fa-github"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href="https://www.instagram.com/panchakarlasairam/?hl=en#"><i
+                                                    class="fab fa-instagram"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href="https://www.linkedin.com/in/panchakarla-leela-sai-ram-9799ab279/"><i
+                                                    class="fab fa-linkedin-in"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.7s">
+                                    <div class="team-item bg-white text-center rounded p-4 pt-0">
+                                        <img class="img-fluid rounded-circle p-4" src="img/praju.jpg" alt="">
+                                        <h5 class="mb-0">Prajwal P S</h5>
+                                        <small>General Secretary</small>
+                                        <div class="d-flex justify-content-center mt-3">
+                                            <a class="btn btn-square btn-primary m-1" href="https://github.com/Prajxl"><i
+                                                    class="fab fa-github"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href="https://www.instagram.com/prajxl_/?hl=en"><i
+                                                    class="fab fa-instagram"></i></a>
+                                            <a class="btn btn-square btn-primary m-1" href="https://www.linkedin.com/in/prajwal-k-164b2b279/"><i
+                                                    class="fab fa-linkedin-in"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Team End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white-50 footer pt-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
+                    <a href="index.html" class="d-inline-block mb-3">
+                        <h1 class="text-white">COGNEX<span class="text-primary"></span></h1>
+                    </a>
+                    <p class="mb-0">At Cognex, we are committed to fostering innovation and technological excellence. Join us in exploring the endless possibilities in coding, artificial intelligence, and creative problem-solving. Together, we build, learn, and grow.</p>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                    <h5 class="text-white mb-4">Get In Touch</h5>
+                    <p><i class="fa fa-map-marker-alt me-3"></i>KVGCE, Karnataka, INDIA</p>
+                    <p><i class="fa fa-envelope me-3"></i>csedepartment30@gmail.com</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/cognex.ai"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                    <h5 class="text-white mb-4">Popular Link</h5>
+                    <a class="btn btn-link" href="about.html">About Us</a>
+                    <a class="btn btn-link" href="contact.html">Contact Us</a>
+                    <a class="btn btn-link" href="service.html">Services</a>
+                    <a class="btn btn-link" href="project.html">Projects</a>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
+                    <h5 class="text-white mb-4">Our Services</h5>
+                    <a class="btn btn-link" >Custom web development</a>
+                    <a class="btn btn-link" >Machine learning</a>
+                    <a class="btn btn-link" >AI Powered Chatbots</a>
+                    <a class="btn btn-link" >Data Science</a>
+                    <a class="btn btn-link" >Robot Technology</a>
+                </div>
+            </div>
+        </div>
+        <div class="container wow fadeIn" data-wow-delay="0.1s">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <a class="border-bottom" href="#">COGNEX</a>, All Right Reserved.
+                        Designed By <a class="border-bottom" href="">Cognex Team</a>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="index.html">Home</a>
+                            <a href="">Cookies</a>
+                            <a href="faq.html">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top pt-2"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

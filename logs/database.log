@@ -1,0 +1,9 @@
+[2025-08-30 09:26:51] [error] Registration failed: Team: Delta Crew, Error: All member information is required!
+[2025-08-30 09:26:52] [error] Registration failed: Team: Delta Crew, Error: All member information is required!
+[2025-08-30 09:27:19] [success] Registration created: Team: Delta Crew, ID: 2, Track: mobile
+[2025-08-30 09:32:04] [success] Registration created: Team: Delta Crew, ID: 5, Track: web
+[2025-08-30 09:36:13] [error] Registration failed: Team: Delta Crew, Error: Team name already exists! Please choose a different name.
+[2025-08-30 09:36:50] [error] Registration failed: Team: Code Brigade, Error: One or more email addresses are already registered!
+[2025-08-30 18:58:56] [success] Registration created: Team: Code Brigade, ID: 6, Track: ai
+[2025-08-30 19:12:22] [success] Registration created: Team: head, ID: 7, Track: ai
+[2025-09-01 15:10:50] [success] Registration created: Team: nasa, ID: 8, Track: blockchain
